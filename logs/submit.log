@@ -1,0 +1,158 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T06:01:44+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T06:01:44+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002048 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002048 --output ./derivatives bash './code/run.sh' '.' '002048' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002048/draft/dandiset.yaml?versionId=.uYlvFVkhWy6sKSOs8ASJI4Ujgd5UQlN'"...
+2026-12-13T06:01:44+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002048 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/.bidsignore (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-gt_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-raw_SPIM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002048/derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz (file) [registered URL]
+action summary:
+  fromkey (ok: 26)
+Registered 26 of 26 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002048 (--missing-file-content=stream, -J 8) ===
+2026-12-13 06:01:51,498 [    INFO] Validating 26 files
+2026-12-13 06:01:52,328 [    INFO] [1/26] dataset_description.json: 16 issues
+2026-12-13 06:01:52,387 [ WARNING] No BIDS reference root provided.
+2026-12-13 06:01:52,387 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:01:52,418 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 06:01:52,418 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:01:52,427 [    INFO] [2/26] .bidsignore: OK
+2026-12-13 06:01:52,473 [    INFO] [3/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,516 [    INFO] [4/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,560 [    INFO] [5/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,603 [    INFO] [6/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,648 [    INFO] [7/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,693 [    INFO] [8/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,738 [    INFO] [9/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,781 [    INFO] [10/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,824 [    INFO] [11/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,867 [    INFO] [12/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,911 [    INFO] [13/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,954 [    INFO] [14/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,998 [    INFO] [15/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,040 [    INFO] [16/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,084 [    INFO] [17/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,126 [    INFO] [18/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,168 [    INFO] [19/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,210 [    INFO] [20/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,252 [    INFO] [21/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,297 [    INFO] [22/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,340 [    INFO] [23/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,383 [    INFO] [24/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,425 [    INFO] [25/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,468 [    INFO] [26/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,470 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 42
+By severity:
+  ERROR: 5
+  HINT: 11
+  INFO: 26
+By validator:
+  dandi: 27
+  bids-validator-deno: 15
+By standard:
+  DANDI-LAYOUT: 27
+  BIDS: 15
+2026-12-13 06:01:53,470 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.01.49Z-3896.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 06:01:54,030 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.01.54Z-5218.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002048/002048/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002048/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T06:01:56+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002048 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002048 --output ./derivatives bash './code/run.sh' '.' '002048' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002048/draft/dandiset.yaml?versionId=.uYlvFVkhWy6sKSOs8ASJI4Ujgd5UQlN'
+Log files location: ./logs/duct_
+Wall Clock Time: 12.718 sec
+Memory Peak Usage (RSS): 614.7 MB
+Memory Average Usage (RSS): 223.2 MB
+Virtual Memory Peak Usage (VSZ): 21.9 GB
+Virtual Memory Average Usage (VSZ): 3.9 GB
+Memory Peak Percentage: 3.40%
+Memory Average Percentage: 1.13%
+CPU Peak Usage: 399.70%
+Average CPU Usage: 121.36%
+

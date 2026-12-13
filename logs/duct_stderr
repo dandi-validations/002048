@@ -1,0 +1,55 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:01:51,498 [    INFO] Validating 26 files
+2026-12-13 06:01:52,328 [    INFO] [1/26] dataset_description.json: 16 issues
+2026-12-13 06:01:52,387 [ WARNING] No BIDS reference root provided.
+2026-12-13 06:01:52,387 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:01:52,418 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 06:01:52,418 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:01:52,427 [    INFO] [2/26] .bidsignore: OK
+2026-12-13 06:01:52,473 [    INFO] [3/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,516 [    INFO] [4/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,560 [    INFO] [5/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,603 [    INFO] [6/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,648 [    INFO] [7/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,693 [    INFO] [8/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,738 [    INFO] [9/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:52,781 [    INFO] [10/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM1_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,824 [    INFO] [11/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,867 [    INFO] [12/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,911 [    INFO] [13/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-GM2_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,954 [    INFO] [14/26] derivatives/micr/sub-PH1/sub-PH1_stain-NEFL_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:52,998 [    INFO] [15/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,040 [    INFO] [16/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM1_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,084 [    INFO] [17/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,126 [    INFO] [18/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,168 [    INFO] [19/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,210 [    INFO] [20/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,252 [    INFO] [21/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,297 [    INFO] [22/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz: OK
+2026-12-13 06:01:53,340 [    INFO] [23/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-GM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,383 [    INFO] [24/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-WM_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,425 [    INFO] [25/26] derivatives/micr/sub-PM1/sub-PM1_stain-PV_seg-WM2_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,468 [    INFO] [26/26] derivatives/micr/sub-PM1/sub-PM1_stain-NEFH_seg-White+Gray+Transition_desc-raw_SPIM.nii.gz: OK
+2026-12-13 06:01:53,470 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 42
+By severity:
+  ERROR: 5
+  HINT: 11
+  INFO: 26
+By validator:
+  dandi: 27
+  bids-validator-deno: 15
+By standard:
+  DANDI-LAYOUT: 27
+  BIDS: 15
+2026-12-13 06:01:53,470 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.01.49Z-3896.log
+2026-12-13 06:01:54,030 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.01.54Z-5218.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
